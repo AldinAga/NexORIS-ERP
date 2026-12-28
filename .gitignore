@@ -1,0 +1,30 @@
+# Anything with real data stays out of Git
+*.sql.gz
+*.bak
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+appsettings.*.local.json
+
+# Tooling
+__pycache__/
+*.pyc
+.venv/
+bin/
+obj/
+.vs/
+.idea/
+.claude/worktrees/
+
+# Output of the daily reports prototype (PDF, mail, databases)
+/out/
+/prototypes/daily-reports/**/*.db*
+/prototypes/daily-reports/**/dnevnik-slanja.txt
+/prototypes/daily-reports/**/*.eml
+/prototypes/daily-reports/**/*.pdf

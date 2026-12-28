@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "companyId": "kucica",
+  "lifecycle": "draft",
+  "identity": {
+    "commercialName": "KUĆICA",
+    "website": "https://kucica.example"
+  },
+  "regional": {
+    "country": "RS",
+    "taxJurisdiction": "RS",
+    "language": "sr-Latn-RS",
+    "functionalCurrency": "RSD",
+    "timeZone": "Europe/Belgrade",
+    "dateFormat": "dd.MM.yyyy.",
+    "numberFormat": {
+      "decimalSeparator": ",",
+      "groupSeparator": "."
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source": "Drawn by tools/branding/build_example.py for an invented company",
+  "official": {
+    "Oglednik-dark.png": "51ccbfc990fd478ffe727826a480f34fbb8d61137459209d083ae72c1b9db58e",
+    "Oglednik-dark.svg": "a559339cc9c3d25ebeb1afb13209afc0a9e2decfc39c6c10e5d0e3c8a741a72c",
+    "Oglednik-icon.png": "378736333d3acc879206614b95b19180139ce3a7d7e1ea8b0c6396a2cb5f4729",
+    "Oglednik-icon.svg": "2b5bc2e41f70cd685b8c7015792031454dc5bc694dabae7c4c0fa61b92a44bce",
+    "Oglednik-light.png": "6e034301d8fb4f277dc09e3ee5a38e31284579949e60015680073045c70a040b",
+    "Oglednik-light.svg": "b6aaaac9d497db4156370c02fa67cd10a0856c8411af6b270d09785583f9e104",
+    "Oglednik-mono-black.png": "b1904725792d982a799ec5c157cea19aa75a217e2114d885099319dd9b7cc8ea",
+    "Oglednik-mono-black.svg": "790a28cc74b3ce90c48fab78bf69b61ce7cf389fa81b79102f9d0fe8ebb9c139",
+    "Oglednik-mono-green.png": "b332cc3c47b9f33a7132b21f97eb91cf7adb01811378e8637470ecf8fc23f1bf",
+    "Oglednik-mono-green.svg": "79c8daafbdad77e891bf40ca1a5cbdc2c64d82bd90e3c949ed26f4eb1e80fc14",
+    "Oglednik-mono-white.png": "6d1553d7c005df3f510367d84d8551d638aa8bfe911aab5a3e148f8ef464ade9",
+    "Oglednik-mono-white.svg": "72e95c259adecfa80310191ed26bcb7cc5fdc1f30b049e9a5678571e94513d59",
+    "Oglednik-stacked.png": "ad05792bcb014a9e89ddb05d0f17b94bfc31024dd8a6eb39531e6549302a1700",
+    "Oglednik-stacked.svg": "a4cfc276e506dad5f5e8a13ca6d888d5776e94b67b0f71c3f17c90d4fc9d5a3e",
+    "Oglednik-symbol.png": "4b42246db1bd71e7500623a7a09c23cbc20c82c9286190992769a6f8a0ba18ef",
+    "Oglednik-symbol.svg": "d74143b083c347a06071592ae4d141010cba5f0297edb0a073f2d11041cfc83f",
+    "Oglednik.ico": "b9642d50fcf7e2a3bf0cff47fff3c7ab462ef1f57b3cb227f8dcc56fa202f027"
+  }
+}

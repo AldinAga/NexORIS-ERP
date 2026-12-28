@@ -1,0 +1,71 @@
+name: checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  configuration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install jsonschema==4.25.1
+      - run: python tools/config/validate_config.py
+      - run: python -m unittest discover -s tools/config/tests
+  services:
+    # Stand-ins for the fiscal processor, e-invoices and the web shop, and a shop without a link to the centre.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        prototype: [mock-pfr, mock-sef, mock-shop, resilience]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover -s prototypes/${{ matrix.prototype }}
+  dotnet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
+      - run: dotnet test prototypes/white-label/NexORIS.Prototype.Tests
+      - run: dotnet test prototypes/daily-reports/NexORIS.Reports.Tests
+  user-interface:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
+      - run: dotnet run --project prototypes/white-label/NexORIS.Desktop.Tests
+  package:
+    # The program as people get it: packed, unpacked, started with its start file, and its window looked at.
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
+      - run: ./prototypes/white-label/check-package.ps1 -Output "$env:RUNNER_TEMP\package"
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: package
+          path: |
+            ${{ runner.temp }}/package/*.zip
+            ${{ runner.temp }}/package/*.png
+          retention-days: 14

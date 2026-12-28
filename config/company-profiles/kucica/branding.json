@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "profileId": "kucica",
+  "identity": {
+    "productName": "Oglednik",
+    "editionName": "KUĆICA Edition",
+    "companyName": "KUĆICA",
+    "taglines": {
+      "en": null,
+      "sr-Latn-RS": "Celokupno poslovanje. Jedan sistem."
+    },
+    "exactNames": [
+      "Oglednik",
+      "KUĆICA"
+    ]
+  },
+  "assets": {
+    "logoLight": "oglednik/Oglednik-light.svg",
+    "logoDark": "oglednik/Oglednik-dark.svg",
+    "logoMono": "oglednik/Oglednik-mono-black.svg",
+    "icon": "oglednik/Oglednik-icon.svg",
+    "windowsIcon": "oglednik/Oglednik.ico",
+    "companyLogo": "kucica/KUCICA-wide.png"
+  },
+  "palette": {
+    "primary": "#1F5C45",
+    "secondary": "#4F8F74",
+    "accent": "#E0A458"
+  },
+  "themes": {
+    "light": {
+      "background": "#F5F7F4",
+      "surface": "#FFFFFF",
+      "surfaceAlt": "#E8F0EB",
+      "text": "#17211C",
+      "textMuted": "#56635C",
+      "border": "#D3DED7",
+      "action": "#1F5C45",
+      "onAction": "#FFFFFF",
+      "navigation": "#1F5C45",
+      "onNavigation": "#FFFFFF",
+      "navigationAccent": "#E0A458",
+      "focus": "#4F8F74",
+      "success": "#2F7D4F",
+      "warning": "#A65E0A",
+      "danger": "#B3261E",
+      "series1": "#2F7D5E",
+      "series2": "#A8741A"
+    },
+    "dark": {
+      "background": "#17211C",
+      "surface": "#1F2C25",
+      "surfaceAlt": "#2C3E34",
+      "text": "#F5F7F4",
+      "textMuted": "#A9B8AF",
+      "border": "#33483C",
+      "action": "#E0A458",
+      "onAction": "#17211C",
+      "navigation": "#111A15",
+      "onNavigation": "#F5F7F4",
+      "navigationAccent": "#E0A458",
+      "focus": "#E0A458",
+      "success": "#7BCB98",
+      "warning": "#E5B567",
+      "danger": "#F2938C",
+      "series1": "#4E9C7B",
+      "series2": "#BC8630"
+    }
+  },
+  "typography": {
+    "family": "Oglednik Rounded",
+    "licenseConfirmed": false,
+    "fallbacks": [
+      "Nunito",
+      "Segoe UI",
+      "Arial"
+    ]
+  },
+  "corners": {
+    "window": 20,
+    "card": 20,
+    "control": 14,
+    "small": 6,
+    "navigation": 14,
+    "indicator": 100
+  },
+  "spacing": {
+    "card": 20,
+    "gap": 14
+  },
+  "login": {
+    "message": "{edition}"
+  },
+  "documents": {
+    "letterhead": "centered",
+    "reportHeader": null,
+    "reportFooter": "{company} | {product} | {page}/{pages}"
+  },
+  "website": "https://kucica.example"
+}
